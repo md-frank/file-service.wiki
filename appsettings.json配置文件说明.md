@@ -1,3 +1,4 @@
+```
 {
   "Logging": {
     "IncludeScopes": false,
@@ -58,3 +59,4 @@
     ]
   }
 }
+```
